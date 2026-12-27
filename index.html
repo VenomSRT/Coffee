@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title">Golden Bean — Кав'ярня</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Golden Bean <span data-i18n="logo_span">Кав'ярня</span></a>
+      <nav>
+        <a href="#menu" data-i18n="nav_menu">Меню</a>
+        <a href="#about" data-i18n="nav_about">Про нас</a>
+        <a href="#visit" data-i18n="nav_visit">Завітати до нас</a>
+      </nav>
+      <div class="header-actions">
+        <select id="langSelect" class="lang-select" aria-label="Language / Мова">
+          <option value="ua">UA — Українська</option>
+          <option value="en">EN — English</option>
+        </select>
+        <a href="#menu" class="btn btn-small" data-i18n="nav_order">Замовити зараз</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <p class="eyebrow" data-i18n="hero_eyebrow">Свіжозварено щодня вранці</p>
+      <h1 data-i18n="hero_h1">Добра кава.<br>Чудові ранки.</h1>
+      <p class="hero-text" data-i18n="hero_text">Зерно малих партій, обсмажене локально та заварене з любов'ю. Посідайтеся — ваша ідеальна чашка чекає.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn" data-i18n="hero_btn_menu">Дивитись меню</a>
+        <a href="#about" class="btn btn-outline" data-i18n="hero_btn_story">Наша історія</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="section">
+    <div class="container">
+      <h2 class="section-title" data-i18n="menu_title">Меню дня</h2>
+      <p class="section-sub" data-i18n="menu_sub">Класичні улюбленці, приготовлені свіжо весь день.</p>
+
+      <div class="menu-grid">
+
+        <article class="card">
+          <img class="card-img" src="images/espresso.jpg" data-i18n-alt="alt_espresso" alt="Еспресо в маленькій чашці">
+          <div class="card-body">
+            <h3 data-i18n="espresso_name">Еспресо</h3>
+            <p class="desc" data-i18n="espresso_desc">Багата, насичена й проста. Ідеальний підбадьорювач.</p>
+            <p class="price">$3.50</p>
+          </div>
+        </article>
+
+        <article class="card featured">
+          <span class="badge" data-i18n="badge">Хіт продажу</span>
+          <img class="card-img" src="images/cappuccino.jpg" data-i18n-alt="alt_cappuccino" alt="Капучино з кремовим артом">
+          <div class="card-body">
+            <h3 data-i18n="cappuccino_name">Капучино</h3>
+            <p class="desc" data-i18n="cappuccino_desc">Шовковисте гаряче молоко, оксамитовий крем, пил какао.</p>
+            <p class="price">$4.75</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-img" src="images/latte.jpg" data-i18n-alt="alt_latte" alt="Латте з латте-артом">
+          <div class="card-body">
+            <h3 data-i18n="latte_name">Латте</h3>
+            <p class="desc" data-i18n="latte_desc">Ніжний еспресо з кремовим молоком та латте-артом.</p>
+            <p class="price">$4.50</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-img" src="images/mocha.jpg" data-i18n-alt="alt_mocha" alt="Мокка з шоколадом">
+          <div class="card-body">
+            <h3 data-i18n="mocha_name">Мокка</h3>
+            <p class="desc" data-i18n="mocha_desc">Еспресо, бельгійський шоколад та гаряче молоко.</p>
+            <p class="price">$5.25</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-img" src="images/flatwhite.jpg" data-i18n-alt="alt_flatwhite" alt="Флет Вайт кава">
+          <div class="card-body">
+            <h3 data-i18n="flatwhite_name">Флет Вайт</h3>
+            <p class="desc" data-i18n="flatwhite_desc">Подвійний рістретто під шовковистим мікропінним кремом.</p>
+            <p class="price">$4.95</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-img" src="images/coldbrew.jpg" data-i18n-alt="alt_coldbrew" alt="Колд Брю кава з льодом">
+          <div class="card-body">
+            <h3 data-i18n="coldbrew_name">Колд Брю</h3>
+            <p class="desc" data-i18n="coldbrew_desc">Настій на 18 годин. Ніжний та солодкий.</p>
+            <p class="price">$5.00</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="container about-inner">
+      <div>
+        <h2 class="section-title" data-i18n="about_title">Про Golden Bean</h2>
+        <p data-i18n="about_p1">З 2012 року Golden Bean — улюблене місце кофеманів району. Ми беремо зерно з маленьких ферм, обсмажуємо малими партіями та варимо кожну чашку на замовлення.</p>
+        <p data-i18n="about_p2">Приходьте заради кави, залишайтесь заради атмосфери — добра музика, тепле світло і люди, що знають ваше ім'я.</p>
+      </div>
+      <div class="about-box">
+        <h3 data-i18n="about_box_title">Чому нас люблять</h3>
+        <ul>
+          <li data-i18n="about_li1">Свіжо обсмажене щотижня</li>
+          <li data-i18n="about_li2">Випічка місцевих пекарень</li>
+          <li data-i18n="about_li3">Безкоштовний Wi-Fi та затишні куточки</li>
+          <li data-i18n="about_li4">Дружелюбні бариста</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" class="section visit">
+    <div class="container visit-grid">
+      <div>
+        <h2 class="section-title" data-i18n="visit_title">Завітати до нас</h2>
+        <p><span data-i18n="visit_address">12 вул. Бейкер, центр</span><br>hello@goldenbean.cafe<br>(555) 012-3456</p>
+      </div>
+      <div>
+        <h3 data-i18n="visit_hours_title">Години роботи</h3>
+        <table class="hours">
+          <tr><td data-i18n="hours_mon_fri">Пн – Пт</td><td data-i18n="hours_mon_time">7:00 – 19:00</td></tr>
+          <tr><td data-i18n="hours_sat">Субота</td><td data-i18n="hours_sat_time">8:00 – 18:00</td></tr>
+          <tr><td data-i18n="hours_sun">Неділя</td><td data-i18n="hours_sun_time">9:00 – 16:00</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p data-i18n="footer">© 2026 Golden Bean Coffee House — З любов'ю до кави.</p>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      en: {
+        title: "Golden Bean Coffee House",
+        logo_span: "Coffee House",
+        nav_menu: "Menu",
+        nav_about: "About",
+        nav_visit: "Visit Us",
+        nav_order: "Order Now",
+        hero_eyebrow: "Freshly brewed every morning",
+        hero_h1: "Good coffee.<br>Great mornings.",
+        hero_text: "Small-batch beans, roasted locally and brewed with care. Pull up a chair — your perfect cup is waiting.",
+        hero_btn_menu: "See the Menu",
+        hero_btn_story: "Our Story",
+        menu_title: "Today's Menu",
+        menu_sub: "Classic favourites, made fresh all day.",
+        badge: "Bestseller",
+        espresso_name: "Espresso",
+        espresso_desc: "Rich, bold and simple. The perfect pick-me-up.",
+        cappuccino_name: "Cappuccino",
+        cappuccino_desc: "Silky steamed milk, velvety foam, a dusting of cocoa.",
+        latte_name: "Latte",
+        latte_desc: "Smooth espresso with creamy milk and latte art.",
+        mocha_name: "Mocha",
+        mocha_desc: "Espresso, Belgian chocolate and steamed milk.",
+        flatwhite_name: "Flat White",
+        flatwhite_desc: "Double ristretto under silky micro-foam.",
+        coldbrew_name: "Cold Brew",
+        coldbrew_desc: "Slow-steeped for 18 hours. Smooth and sweet.",
+        alt_espresso: "Espresso in a small cup",
+        alt_cappuccino: "Cappuccino with foam art",
+        alt_latte: "Latte with latte art",
+        alt_mocha: "Mocha with chocolate",
+        alt_flatwhite: "Flat white coffee",
+        alt_coldbrew: "Cold brew coffee over ice",
+        about_title: "About Golden Bean",
+        about_p1: "Since 2012, Golden Bean has been the neighbourhood spot for coffee lovers. We source our beans from small farms, roast them in small batches, and brew every cup to order.",
+        about_p2: "Come for the coffee, stay for the atmosphere — good music, warm light, and people who know your name.",
+        about_box_title: "Why people love us",
+        about_li1: "Freshly roasted every week",
+        about_li2: "Locally baked pastries",
+        about_li3: "Free Wi-Fi & comfy corners",
+        about_li4: "Friendly baristas",
+        visit_title: "Visit Us",
+        visit_address: "12 Baker Street, Downtown",
+        visit_hours_title: "Opening Hours",
+        hours_mon_fri: "Mon – Fri",
+        hours_mon_time: "7:00 AM – 7:00 PM",
+        hours_sat: "Saturday",
+        hours_sat_time: "8:00 AM – 6:00 PM",
+        hours_sun: "Sunday",
+        hours_sun_time: "9:00 AM – 4:00 PM",
+        footer: "© 2026 Golden Bean Coffee House — Brewed with love."
+      },
+      ua: {
+        title: "Golden Bean — Кав'ярня",
+        logo_span: "Кав'ярня",
+        nav_menu: "Меню",
+        nav_about: "Про нас",
+        nav_visit: "Завітати до нас",
+        nav_order: "Замовити зараз",
+        hero_eyebrow: "Свіжозварено щодня вранці",
+        hero_h1: "Добра кава.<br>Чудові ранки.",
+        hero_text: "Зерно малих партій, обсмажене локально та заварене з любов'ю. Посідайтеся — ваша ідеальна чашка чекає.",
+        hero_btn_menu: "Дивитись меню",
+        hero_btn_story: "Наша історія",
+        menu_title: "Меню дня",
+        menu_sub: "Класичні улюбленці, приготовлені свіжо весь день.",
+        badge: "Хіт продажу",
+        espresso_name: "Еспресо",
+        espresso_desc: "Багата, насичена й проста. Ідеальний підбадьорювач.",
+        cappuccino_name: "Капучино",
+        cappuccino_desc: "Шовковисте гаряче молоко, оксамитовий крем, пил какао.",
+        latte_name: "Латте",
+        latte_desc: "Ніжний еспресо з кремовим молоком та латте-артом.",
+        mocha_name: "Мокка",
+        mocha_desc: "Еспресо, бельгійський шоколад та гаряче молоко.",
+        flatwhite_name: "Флет Вайт",
+        flatwhite_desc: "Подвійний рістретто під шовковистим мікропінним кремом.",
+        coldbrew_name: "Колд Брю",
+        coldbrew_desc: "Настій на 18 годин. Ніжний та солодкий.",
+        alt_espresso: "Еспресо в маленькій чашці",
+        alt_cappuccino: "Капучино з кремовим артом",
+        alt_latte: "Латте з латте-артом",
+        alt_mocha: "Мокка з шоколадом",
+        alt_flatwhite: "Флет Вайт кава",
+        alt_coldbrew: "Колд Брю кава з льодом",
+        about_title: "Про Golden Bean",
+        about_p1: "З 2012 року Golden Bean — улюблене місце кофеманів району. Ми беремо зерно з маленьких ферм, обсмажуємо малими партіями та варимо кожну чашку на замовлення.",
+        about_p2: "Приходьте заради кави, залишайтесь заради атмосфери — добра музика, тепле світло і люди, що знають ваше ім'я.",
+        about_box_title: "Чому нас люблять",
+        about_li1: "Свіжо обсмажене щотижня",
+        about_li2: "Випічка місцевих пекарень",
+        about_li3: "Безкоштовний Wi-Fi та затишні куточки",
+        about_li4: "Дружелюбні бариста",
+        visit_title: "Завітати до нас",
+        visit_address: "12 вул. Бейкер, центр",
+        visit_hours_title: "Години роботи",
+        hours_mon_fri: "Пн – Пт",
+        hours_mon_time: "7:00 – 19:00",
+        hours_sat: "Субота",
+        hours_sat_time: "8:00 – 18:00",
+        hours_sun: "Неділя",
+        hours_sun_time: "9:00 – 16:00",
+        footer: "© 2026 Golden Bean Coffee House — З любов'ю до кави."
+      }
+    };
+
+    function setLang(lang) {
+      const dict = translations[lang] || translations.ua;
+      document.documentElement.lang = lang;
+      document.title = dict.title;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+      document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+        const key = el.getAttribute('data-i18n-alt');
+        if (dict[key]) el.alt = dict[key];
+      });
+      document.getElementById('langSelect').value = lang;
+      try { localStorage.setItem('siteLang', lang); } catch(e) {}
+    }
+
+    const saved = (() => { try { return localStorage.getItem('siteLang'); } catch(e) { return null; } })();
+    setLang(saved === 'en' || saved === 'ua' ? saved : 'ua');
+
+    document.getElementById('langSelect').addEventListener('change', function() {
+      setLang(this.value);
+    });
+  </script>
+</body>
+</html>
