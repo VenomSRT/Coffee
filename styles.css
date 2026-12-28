@@ -3,7 +3,9 @@
   --coffee: #6F4E37; --dark: #3B2A1E; --cream: #F7F1E6;
   --accent: #C89B6D; --text: #2E2118; --muted: #7A6650;
 }
-body { font-family: Georgia, 'Times New Roman', serif; color: var(--text); background: var(--cream); line-height: 1.6; }
+body { font-family: Arial, Helvetica, sans-serif; color: var(--text); background: var(--cream); line-height: 1.6; }
+/* Clickable elements: bold Arial */
+a, button, select, input, label, .btn, .logo, nav a, .lang-select { font-family: Arial, Helvetica, sans-serif; font-weight: bold; }
 .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
 .site-header { background: #fffdf9; border-bottom: 1px solid #E8DCC8; position: sticky; top: 0; z-index: 10; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; }
