@@ -1,4 +1,6 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 80px; }
 :root {
   --coffee: #6F4E37; --dark: #3B2A1E; --cream: #F7F1E6;
   --accent: #C89B6D; --text: #2E2118; --muted: #7A6650;
